@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mc-red: #EB001B;
+  --color-mc-orange: #F79E1B;
+  --color-mc-overlap: #FF5F00;
+  --color-mc-dark: #1A1A2A;
+  --color-bg: #FAF9F7;
+  --color-surface: #FFFFFF;
+  --color-gray-50: #F7F6F4;
+  --color-gray-100: #EEECE9;
+  --color-gray-500: #857E74;
+  --color-gray-700: #4A4540;
+
+  --font-display: 'Syne', system-ui, sans-serif;
+  --font-ui: 'DM Sans', system-ui, sans-serif;
+  --font-code: 'DM Mono', monospace;
+}
